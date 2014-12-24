@@ -1,5 +1,5 @@
 # TA-fortinet
-The goal of this technology add-on (TA) is to provide Splunk and Fortinet users with the capability to ingest machine-generated data from various Fortinet products into Splunk. TA-fortinet is intended to be compliant with the Splunk Common Information Model (CIM).
+The goal of this technology add-on (TA) is to provide Splunk and Fortinet users with the capability to ingest machine-generated data from various Fortinet products into Splunk Enterprise. TA-fortinet is intended to be compliant with the Splunk Common Information Model (CIM).
 
 This is a TA, which means it is primarily designed to get machine data into Splunk rather than getting it out of Splunk.  Because of that, the TA contains no knowledge objects such as reports, alerts, dashboards, etc. 
 
