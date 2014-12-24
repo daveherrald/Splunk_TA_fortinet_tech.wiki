@@ -9,7 +9,7 @@ This version provides a single source type fortinet:fortigate.  This sourcetype 
 ## Useful Links
 * http://www.splunk.com
 * http://docs.splunk.com
-* https://apps.splunk.com
+* http://apps.splunk.com
 * http://docs.splunk.com/Documentation/CIM/4.0.0/User/NetworkTraffic
 * http://docs.splunk.com/Documentation/CIM/4.1.0/User/NetworkTraffic
 * http://www.fortinet.com
