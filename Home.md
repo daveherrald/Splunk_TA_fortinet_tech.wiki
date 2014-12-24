@@ -8,10 +8,14 @@ This version provides a single source type fortinet:fortigate.  This sourcetype 
 
 ## Links
 http://www.splunk.com
+
 http://docs.splunk.com
+
 https://apps.splunk.com
 
+
 http://www.fortinet.com
+
 http://docs.fortinet.com
 
 
