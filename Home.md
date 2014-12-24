@@ -12,7 +12,6 @@ This version provides a single source type fortinet:fortigate.  This sourcetype 
 * https://apps.splunk.com
 * http://docs.splunk.com/Documentation/CIM/4.0.0/User/NetworkTraffic
 * http://docs.splunk.com/Documentation/CIM/4.1.0/User/NetworkTraffic
-
 * http://www.fortinet.com
 * http://docs.fortinet.com
 * http://docs.fortinet.com/d/fortios-log-message-reference
