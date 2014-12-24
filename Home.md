@@ -4,6 +4,15 @@ The goal of this technology add-on (TA) is to provide Splunk and Fortinet users 
 As this TA matures, we may consider publishing it to [Splunk Apps](https://apps.splunk.com) 
 
 ## V0.01 - Initial version
-This version provides a single source type fortinet:fortigate.  This sourcetype is intended to service FortiGate logs only.  This version is mapped to version 4.0.0 of the Splunk CIM, and is limited to the [Network Traffic](http://docs.splunk.com/Documentation/CIM/4.0.0/User/NetworkTraffic) model at this time.
+This version provides a single source type fortinet:fortigate.  This sourcetype is intended to service FortiGate logs only.  This version is mapped to version 4.0.0 of the Splunk CIM, and is limited to the [Network Traffic](http://docs.splunk.com/Documentation/CIM/4.0.0/User/NetworkTraffic) model at this time.  This version was developed and tested using machine data generated from a FortiGate 90DPOErunning FortiOS v5.2.2.
+
+## Links
+http://www.splunk.com
+http://docs.splunk.com
+https://apps.splunk.com
+
+http://www.fortinet.com
+http://docs.fortinet.com
+
 
 
