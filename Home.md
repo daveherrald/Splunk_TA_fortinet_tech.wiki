@@ -9,11 +9,13 @@ As this TA matures, we may consider publishing it to [Splunk Apps](https://apps.
 This version provides a single source type fortinet:fortigate.  This sourcetype is intended to service FortiGate logs only.  This version is mapped to version 4.0.0 of the Splunk CIM, and is limited to the [Network Traffic](http://docs.splunk.com/Documentation/CIM/4.0.0/User/NetworkTraffic) model at this time.  This version was developed and tested on Splunk Enterprise version 6.2.1 Build 245427 running on 64 bit CentOS Linux version 6.6  using machine data generated from a FortiGate 90DPOErunning FortiOS v5.2.2.
 
 ## Useful Links
+###Splunk
 * http://www.splunk.com
 * http://docs.splunk.com
 * http://apps.splunk.com
 * http://docs.splunk.com/Documentation/CIM/4.0.0/User/NetworkTraffic
 * http://docs.splunk.com/Documentation/CIM/4.1.0/User/NetworkTraffic
+###Fortinet
 * http://www.fortinet.com
 * http://docs.fortinet.com
 * http://docs.fortinet.com/d/fortios-log-message-reference
