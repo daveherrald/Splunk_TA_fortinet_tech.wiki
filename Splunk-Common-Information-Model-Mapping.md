@@ -2,7 +2,9 @@ This page documents the mapping of Fortinet machine data to the Splunk Common In
 
 # FortiGate
 This TA has been developed and tested using machine data generated on FortiOS version 5.2.2.
+
 |CIM Model                     | Applicability |
+|------------------------------|:-------------:|
 |Alerts                        | Yes           |
 |Application State             | No            |
 |Authentication                | Yes           |
