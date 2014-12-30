@@ -4,7 +4,7 @@ This page documents the mapping of Fortinet machine data to the Splunk Common In
 
 |CIM Model                     | Applicability |
 |------------------------------|:-------------:|
-|Alerts                        | Yes           |
+|Alerts                        | No           |
 |Application State             | No            |
 |Authentication                | Yes           |
 |Certificates                  | Yes           |
