@@ -1,6 +1,6 @@
 This page documents the mapping of Fortinet machine data to the Splunk Common Information Model (CIM) version 4.1.0.
 
-# FortiGate
+## FortiGate
 This TA has been developed and tested using machine data generated on FortiOS version 5.2.2.
 
 |CIM Model                     | Applicability |
@@ -27,7 +27,4 @@ This TA has been developed and tested using machine data generated on FortiOS ve
 |Vulnerabilities               | No            |
 |Web                           | Yes           |
 
-# FortiAuthenticator
-
-# FortiSandbox
 
