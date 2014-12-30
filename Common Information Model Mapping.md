@@ -7,7 +7,7 @@ This page documents the mapping of Fortinet machine data to the Splunk Common In
 |Alerts                        | No           |
 |Application State             | No            |
 |Authentication                | Yes           |
-|Certificates                  | Yes           |
+|Certificates                  | No           |
 |Change Analysis               | Yes           |
 |Databases                     | No            |
 |Email                         | Yes           |
